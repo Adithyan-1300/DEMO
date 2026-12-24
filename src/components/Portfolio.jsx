@@ -4,11 +4,11 @@ import { motion } from "framer-motion";
 
 const projectData = [
   {
-    image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800",
-    title: "Portfolio Website",
-    tags: ["HTML", "CSS", "JavaScript"],
-    link: "https://portfolio-cyan-five-bsasv9p3i6.vercel.app/",
-    github: "https://github.com/adithyan-s-coder/portfolio.git",
+    image: "/vigilant-ai.jpg",
+    title: "Vigilant AI Engine",
+    tags: ["Python", "FastAPI", "Machine Learning", "MySQL", "JavaScript"],
+    link: "https://vigilantai-nu.vercel.app/login.html",
+    github: "https://github.com/adithyan-s-coder/vigilant.ai.git",
   },
   {
     image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800",
